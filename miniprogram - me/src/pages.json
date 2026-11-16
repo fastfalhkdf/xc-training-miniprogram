@@ -1,0 +1,100 @@
+{
+	"easycom": {
+				"autoscan": true,
+				// 注意一定要放在custom里，否则无效，https://ask.dcloud.net.cn/question/131175
+				"custom": {
+					"^u--(.*)": "uview-plus/components/u-$1/u-$1.vue",
+					"^up-(.*)": "uview-plus/components/u-$1/u-$1.vue",
+					"^u-([^-].*)": "uview-plus/components/u-$1/u-$1.vue"
+				}
+			},
+	"pages": [ //pages数组中第一项表示应用启动页，参考：https://uniapp.dcloud.io/collocation/pages
+		{
+			"path": "pages/index/index",
+			"style": {
+				"navigationBarTitleText": "uni-app"
+			}
+		},
+		{
+			"path": "pages/car/car",
+			"style": {
+				"navigationBarTitleText": ""
+			}
+		},
+		{
+			"path": "pages/category/category",
+			"style": {
+				"navigationBarTitleText": ""
+			}
+		},
+		{
+			"path": "pages/mine/mine",
+			"style": {
+				"navigationBarTitleText": ""
+			}
+		},
+		{
+			"path": "pages/detail/detail",
+			"style": {
+				"navigationBarTitleText": ""
+			}
+		},
+		{
+			"path": "pages/confirm/confirm",
+			"style": {
+				"navigationBarTitleText": "确认订单"
+			}
+		},
+		{
+			"path": "pages/myOrder/myOrder",
+			"style": {
+				"navigationBarTitleText": "我的订单"
+			}
+		},
+		{
+			"path": "pages/myCollect/myCollect",
+			"style": {
+				"navigationBarTitleText": "我的收藏"
+			}
+		},
+		{
+			"path": "pages/myAddress/myAddress",
+			"style": {
+				"navigationBarTitleText": "我的地址"
+			}
+		}
+	],
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "uni-app",
+		"navigationBarBackgroundColor": "#F8F8F8",
+		"backgroundColor": "#F8F8F8"
+	},
+	"tabBar": {
+	    "color": "#333333",
+	    "selectedColor": "#F3AF28",
+	    "borderStyle": "black",
+	    "backgroundColor": "#ffffff",
+	    "list": [{
+	      "pagePath": "pages/index/index",
+	      "iconPath": "static/home.png",
+	      "selectedIconPath": "static/home_select.png",
+	      "text": "首页"
+	    }, {
+	      "pagePath": "pages/category/category",
+	      "iconPath": "static/category.png",
+	      "selectedIconPath": "static/category_select.png",
+	      "text": "分类"
+	    }, {
+	      "pagePath": "pages/car/car",
+	      "iconPath": "static/car.png",
+	      "selectedIconPath": "static/car_select.png",
+	      "text": "购物车"
+	    }, {
+	      "pagePath": "pages/mine/mine",
+	      "iconPath": "static/mine.png",
+	      "selectedIconPath": "static/mine_select.png",
+	      "text": "我的"
+	    }]
+	  }
+}
